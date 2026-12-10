@@ -1,6 +1,6 @@
 # Báo cáo Day 24 · Robot
 
-- Họ tên: Lai Trong Duc
+- Họ tên: Lại Trọng Đức
 - MSSV: `2A202604019`
 - Môi trường: Python `3.12.16`, NumPy `2.5.5`, pytest `9.2.0`
 - Commit trước reveal: `e7b37b2` (`solution_sha`: `914507975d29`)
