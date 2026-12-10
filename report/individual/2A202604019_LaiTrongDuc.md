@@ -14,7 +14,7 @@
 
 Bảng tổng hợp theo split × cấu hình (trung bình trên 20 lượt mỗi dòng):
 
-| Split | Mode | `use_gyro` | ATE (m) | NIS in-band (95%) | NEES in-band (95%) | NIS mean | Sai số $|\hat{\tau}-\tau|$ (s) |
+| Split | Mode | `use_gyro` | ATE (m) | NIS in-band (95%) | NEES in-band (95%) | NIS mean | Sai số offset (s) |
 |---|---|---|---:|---:|---:|---:|---:|
 | tuning | `compensated` | False | 0.0287 | 0.9461 | 0.7727 | 2.1115 | 0.0020 |
 | tuning | `compensated` | True | 0.0351 | 0.8641 | 0.6271 | 4.0717 | 0.0020 |
